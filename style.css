@@ -1,8 +1,43 @@
-p{
-    background-color: aquamarine;
+/* Use a different font */
+body {
+    font-family: Arial, Helvetica, sans-serif;
 }
 
+/* Style the link */
+a {
+    color: green;              /* custom color */
+    text-decoration: none;     /* remove underline */
+}
 
-h1{
-    color: blanchedalmond;
+a:hover {
+    color: darkgreen;          /* hover effect */
+}
+
+/* Style the image */
+img {
+    border: 2px solid #333;
+    border-radius: 10px;       /* rounded corners */
+}
+
+/* Table styling */
+table {
+    border-collapse: collapse;
+    width: 60%;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: center;
+}
+
+/* Alternate row background */
+tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* Remove default bullets from list */
+ul {
+    list-style-type: none;
+    padding: 0;
 }
